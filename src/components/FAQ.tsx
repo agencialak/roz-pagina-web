@@ -26,6 +26,7 @@ const FAQ = () => {
           </p>
           <a
             href="https://wa.me/573218515587"
+            data-cta="preguntas-frecuentes"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm font-medium text-ink border-b border-ink pb-0.5 hover:text-primary-700 hover:border-primary-700 transition-colors"

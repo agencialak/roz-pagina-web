@@ -143,6 +143,7 @@ const Footer = () => {
               </motion.a>
               <motion.a
                 href="https://wa.me/573218515587"
+                data-cta="pie-de-pagina"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}

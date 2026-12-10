@@ -28,6 +28,16 @@
       gtag('js', new Date());
 
       gtag('config', 'G-ZBZKCSQE45');
+
+      // Clic en cualquier botón o enlace de WhatsApp: evento whatsapp_click en Google Analytics con la
+      // página y la ubicación del botón (data-cta). A Meta ya le llega "Lead" desde Google Tag Manager.
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest && e.target.closest('a[href*="wa.me/"]');
+        if (!a) return;
+        var lugar = a.getAttribute('data-cta') || (a.closest('nav') ? 'menu' : a.closest('footer') ? 'pie-de-pagina' : a.closest('article, .prose') ? 'texto-del-articulo' : 'otro');
+        gtag('event', 'whatsapp_click', { pagina: location.pathname, ubicacion: lugar, transport_type: 'beacon' });
+        if (window.__loadTracking) window.__loadTracking();
+      }, true);
     </script>
 
     <!-- Meta Pixel Code -->

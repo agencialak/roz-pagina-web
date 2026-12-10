@@ -255,6 +255,20 @@ const BlogPostDetail = () => {
                   </ul>
                 )
               }
+              if (/^\d+\. /.test(paragraph)) {
+                return (
+                  <ol key={idx} className="space-y-3">
+                    {paragraph.split('\n').map((item, i) => (
+                      <li key={i} className="relative pl-9">
+                        <span aria-hidden className="absolute left-0 top-[0.15em] w-6 h-6 rounded-full bg-primary-600/10 text-primary-700 text-sm font-semibold flex items-center justify-center">
+                          {i + 1}
+                        </span>
+                        {renderInline(item.replace(/^\d+\. /, ''))}
+                      </li>
+                    ))}
+                  </ol>
+                )
+              }
               if (paragraph.startsWith('---')) {
                 return <div key={idx} className="!my-10 border-t border-ink/10" />
               }

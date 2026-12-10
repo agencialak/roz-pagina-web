@@ -1148,7 +1148,7 @@ Una fecha comercial no se gana el día de la fecha. Se gana en las semanas anter
 
 ## Julio a diciembre de 2027
 
-- **Vacaciones de mitad de año: finales de junio y julio.**
+- **Vacaciones de mitad de año: finales de junio y julio.** En 2027 julio tiene dos puentes seguidos; los festivos del año están en [festivos en Colombia 2027](/blog/festivos-colombia-2027).
 - **Amor y Amistad: sábado 18 de septiembre.** La fecha de regalos más importante del segundo semestre después de Navidad.
 - **Halloween: domingo 31 de octubre.**
 - **Black Friday: viernes 26 de noviembre.** Cyber Monday, lunes 29 de noviembre.
@@ -1168,10 +1168,15 @@ Una fecha comercial no se gana el día de la fecha. Se gana en las semanas anter
 - **La oferta definida desde antes.** Precio, envío, horarios y fecha límite para recibir el pedido a tiempo.
 - **Mira qué hizo la competencia el año pasado.** Puedes revisarlo en la [biblioteca de anuncios de Meta](/blog/biblioteca-de-anuncios-meta-ver-anuncios-competencia).
 
+## ¿Quieres llegar preparado a la próxima fecha?
+
+Planeamos y manejamos la [publicidad en Facebook e Instagram](/servicios/meta-ads) de negocios en Colombia para fechas como estas: cuándo arrancar, con cuánto presupuesto, qué anuncios usar y cómo atender los mensajes que llegan por WhatsApp. Si tu próxima fecha fuerte es Navidad, San Valentín o el Día de la Madre, escríbenos con unas semanas de anticipación y la preparamos juntos.
+
 Las fechas son las mismas para todos los negocios. La diferencia la hace quién empieza a prepararse primero.
     `,
     image: '/blog/fechas-comerciales-colombia.jpg',
     date: '2026-11-03',
+    updated: '2026-12-10',
     category: 'estrategia',
     readTime: 4,
     author: 'Nikolas Garcia - ROZ Social Media',
@@ -1319,6 +1324,82 @@ Si el informe no te dice qué se va a hacer distinto el próximo mes, es un pant
     date: '2026-11-17',
     category: 'educativo',
     readTime: 3,
+    author: 'Nikolas Garcia - ROZ Social Media',
+  },
+  {
+    id: 'festivos-colombia-2027',
+    slug: 'festivos-colombia-2027',
+    title: 'Festivos en Colombia 2027: los 19 festivos y los puentes',
+    excerpt: 'Calendario 2027 de Colombia con festivos: las 19 fechas (incluido el nuevo festivo de la Virgen de Chiquinquirá), los 13 fines de semana largos y cómo afectan la publicidad de tu negocio.',
+    content: `
+# Festivos en Colombia 2027: los 19 festivos y los puentes
+
+En 2027 Colombia tiene **19 festivos**, uno más que en 2026. El nuevo es el de la Virgen de Chiquinquirá, que se celebra por primera vez el lunes 12 de julio. Diez de los festivos se pasan a lunes y dejan fines de semana largos.
+
+Aquí está el calendario completo y, al final, lo que significa para la publicidad de un negocio.
+
+## Enero a junio
+
+- **Viernes 1 de enero:** Año Nuevo.
+- **Lunes 11 de enero:** Reyes Magos.
+- **Lunes 22 de marzo:** San José.
+- **Jueves 25 de marzo:** Jueves Santo.
+- **Viernes 26 de marzo:** Viernes Santo.
+- **Sábado 1 de mayo:** Día del Trabajo.
+- **Lunes 10 de mayo:** Ascensión del Señor.
+- **Lunes 31 de mayo:** Corpus Christi.
+- **Lunes 7 de junio:** Sagrado Corazón.
+
+## Julio a diciembre
+
+- **Lunes 5 de julio:** San Pedro y San Pablo.
+- **Lunes 12 de julio:** Virgen de Chiquinquirá (festivo nuevo).
+- **Martes 20 de julio:** Día de la Independencia.
+- **Sábado 7 de agosto:** Batalla de Boyacá.
+- **Lunes 16 de agosto:** Asunción de la Virgen.
+- **Lunes 18 de octubre:** Día de la Raza.
+- **Lunes 1 de noviembre:** Todos los Santos.
+- **Lunes 15 de noviembre:** Independencia de Cartagena.
+- **Miércoles 8 de diciembre:** Inmaculada Concepción.
+- **Sábado 25 de diciembre:** Navidad.
+
+Tres festivos caen en sábado (1 de mayo, 7 de agosto y 25 de diciembre), así que no dejan día libre extra.
+
+## Los puentes de 2027
+
+- 1 al 3 de enero
+- 9 al 11 de enero
+- 20 al 22 de marzo
+- 25 al 28 de marzo (Semana Santa, el más largo)
+- 8 al 10 de mayo
+- 29 al 31 de mayo
+- 5 al 7 de junio
+- 3 al 5 de julio
+- 10 al 12 de julio
+- 14 al 16 de agosto
+- 16 al 18 de octubre
+- 30 de octubre al 1 de noviembre
+- 13 al 15 de noviembre
+
+Julio tiene dos puentes seguidos (3 al 5 y 10 al 12) y luego el martes 20. Para muchos negocios va a ser un mes de semanas cortas.
+
+## Qué significa para la publicidad de tu negocio
+
+Un puente no le pega igual a todos. En nuestras campañas lo revisamos así:
+
+- **Turismo, restaurantes y entretenimiento:** el puente es temporada. La publicidad tiene que estar corriendo desde antes del viernes, porque la gente decide el plan durante la semana.
+- **Servicios, clínicas y negocios B2B:** el lunes festivo casi nadie agenda ni responde. Si tu campaña busca citas o reuniones, ese día rinde menos y conviene no forzarla.
+- **Comercio y domicilios:** depende del producto. Lo que se usa en casa o en el paseo puede vender más; lo demás suele bajar.
+- **El WhatsApp:** si la campaña sigue corriendo en el puente, alguien tiene que responder. Un mensaje que llega el sábado y se contesta el martes casi siempre es una venta perdida.
+
+Los festivos se cruzan con las fechas comerciales del año. Las tienes todas en nuestro [calendario de fechas comerciales en Colombia 2027](/blog/fechas-comerciales-colombia-2026-2027).
+
+Si quieres que planeemos tu [publicidad en Facebook e Instagram](/servicios/meta-ads) alrededor de estas fechas, escríbenos y lo armamos con tiempo.
+    `,
+    image: '/blog/festivos-colombia-2027.jpg',
+    date: '2026-12-10',
+    category: 'educativo',
+    readTime: 4,
     author: 'Nikolas Garcia - ROZ Social Media',
   },
 ]

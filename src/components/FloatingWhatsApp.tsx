@@ -4,6 +4,7 @@ const FloatingWhatsApp = () => {
   return (
     <motion.a
       href="https://wa.me/573218515587"
+      data-cta="boton-flotante"
       target="_blank"
       rel="noopener noreferrer"
       whileHover={{ scale: 1.15 }}

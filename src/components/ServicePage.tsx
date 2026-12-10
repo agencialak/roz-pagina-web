@@ -81,6 +81,7 @@ const ServicePage = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.45, duration: 0.8 }}
             href="https://wa.me/573218515587"
+            data-cta="servicio"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-4 pl-7 pr-2 py-2 bg-ink text-white font-medium rounded-full shadow-[0_10px_30px_-10px_rgba(109,40,255,0.6)] hover:-translate-y-0.5 transition-transform min-h-[52px]"

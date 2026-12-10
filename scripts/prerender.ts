@@ -80,6 +80,13 @@ function contentToHtml(content: string): string {
           .join('')
         return `<ul>${items}</ul>`
       }
+      if (/^\d+\. /.test(b)) {
+        const items = b
+          .split('\n')
+          .map((l) => `<li>${inline(l.replace(/^\d+\. /, ''))}</li>`)
+          .join('')
+        return `<ol>${items}</ol>`
+      }
       return `<p>${inline(b)}</p>`
     })
     .join('\n')

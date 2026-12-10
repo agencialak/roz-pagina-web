@@ -79,6 +79,7 @@ const Hero = () => {
         >
           <motion.a
             href="https://wa.me/573218515587"
+            data-cta="portada"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ y: -2 }}

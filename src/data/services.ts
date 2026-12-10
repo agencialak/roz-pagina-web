@@ -30,7 +30,7 @@ export const services: ServicePageData[] = [
     heading: ['Publicidad en Facebook e Instagram en Pereira', 'para negocios que necesitan vender'],
     metaTitle: 'Publicidad en Facebook e Instagram en Pereira | Agencia Roz',
     metaDescription:
-      'Publicidad en Facebook, Instagram y WhatsApp (Meta Ads) desde Pereira para clínicas, restaurantes, e-commerce y eventos. Más de $100M COP invertidos.',
+      'Agencia en Pereira que maneja tu publicidad en Facebook e Instagram para traer clientes por WhatsApp. Más de $100M COP invertidos y 5,0 en Google. Escríbenos.',
     intro:
       'Diseñamos y manejamos tu publicidad en Facebook, Instagram y WhatsApp (Meta Ads) desde Pereira para toda Colombia y cualquier parte del mundo, pensada para generar conversaciones y ventas, no solo alcance. Cada campaña arranca con investigación de mercado y se optimiza semana a semana con datos reales.',
     forWhom: [
@@ -73,7 +73,7 @@ export const services: ServicePageData[] = [
     heading: ['Manejo de redes sociales en Pereira', 'con estrategia detrás'],
     metaTitle: 'Manejo y gestión de redes sociales en Pereira | Agencia Roz',
     metaDescription:
-      'Manejo de redes sociales en Pereira: estrategia de contenido, diseño, publicación y crecimiento de seguidores reales en Instagram y Facebook.',
+      'Manejo de redes sociales en Pereira: estrategia, diseño, publicación y seguidores reales en Instagram y Facebook, conectado con tu publicidad. 5,0 en Google.',
     intro:
       'Nos encargamos del manejo y la gestión de las redes sociales de tu marca en Instagram y Facebook: estrategia de contenido, calendario, diseño, publicación y crecimiento de comunidad. Todo conectado con la pauta, para que cada publicación trabaje para el mismo objetivo.',
     forWhom: [
@@ -108,9 +108,9 @@ export const services: ServicePageData[] = [
     ogImage: '/og-produccion-audiovisual.jpg',
     name: 'Producción audiovisual',
     heading: ['Producción audiovisual en Pereira', 'para redes y pauta'],
-    metaTitle: 'Producción audiovisual en Pereira para redes sociales | Agencia Roz',
+    metaTitle: 'Productora audiovisual en Pereira: videos para redes | Agencia Roz',
     metaDescription:
-      'Grabación y edición de reels, videos para anuncios, testimonios y cubrimiento de eventos con equipo propio de producción en Pereira. Más de 120M de visualizaciones generadas.',
+      'Grabamos y editamos reels, videos para anuncios y testimonios con equipo propio en Pereira. Más de 120M de visualizaciones generadas. Escríbenos y cotiza tu video.',
     intro:
       'Grabamos y editamos el contenido que tu marca necesita para redes y anuncios: reels, videos para pauta, testimonios y cubrimiento de eventos. Con equipo propio de producción — dirección, cámara y edición en la misma agencia.',
     forWhom: [

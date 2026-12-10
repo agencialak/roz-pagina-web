@@ -19,6 +19,7 @@ const BlogCta = ({ title, text }: { title: ReactNode; text: string }) => (
       <p className="text-white/60 mb-8 max-w-xl mx-auto">{text}</p>
       <a
         href="https://wa.me/573218515587"
+        data-cta="blog"
         target="_blank"
         rel="noopener noreferrer"
         className="group inline-flex items-center gap-4 pl-7 pr-2 py-2 rounded-full bg-white text-ink font-medium hover:-translate-y-0.5 transition-transform"

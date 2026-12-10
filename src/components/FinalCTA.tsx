@@ -65,6 +65,7 @@ const FinalCTA = () => {
           >
             <motion.a
               href="https://wa.me/573218515587"
+              data-cta="cierre"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ y: -2 }}
