@@ -131,6 +131,7 @@ function postJsonLd(post: BlogPost) {
     description: post.excerpt,
     image: `${SITE_URL}${post.image}`,
     datePublished: post.date,
+    ...(post.updated ? { dateModified: post.updated } : {}),
     inLanguage: 'es',
     author: {
       '@type': 'Person',

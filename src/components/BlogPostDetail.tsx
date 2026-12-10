@@ -93,6 +93,7 @@ const BlogPostDetail = () => {
       description: post.excerpt,
       image: `https://rozagencia.com${post.image}`,
       datePublished: post.date,
+      ...(post.updated ? { dateModified: post.updated } : {}),
       inLanguage: 'es',
       author: {
         '@type': 'Person',
@@ -202,7 +203,8 @@ const BlogPostDetail = () => {
                   )}
                 </p>
                 <p className="text-xs text-ink-subtle">
-                  {formatPostDate(post.date)} · {post.readTime} min de lectura
+                  {formatPostDate(post.date)}
+                  {post.updated ? ` · Actualizado el ${formatPostDate(post.updated)}` : ''} · {post.readTime} min de lectura
                 </p>
               </div>
             </div>

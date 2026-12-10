@@ -8,6 +8,8 @@ export interface BlogPost {
   /** Láminas adicionales del carrusel (además de `image`, que sigue siendo la portada) */
   images?: string[]
   date: string
+  /** Fecha de la última actualización del contenido, si se revisó después de publicarse */
+  updated?: string
   category: 'educativo' | 'casos' | 'estrategia' | 'tendencia'
   readTime: number
   author: string
@@ -892,40 +894,53 @@ Antes de pedir que cambien la segmentación, revisa qué pasa después del clic.
   {
     id: 'alerta-navegacion-productos',
     slug: 'navegacion-de-productos-meta-como-desactivarla',
-    title: 'Navegación de productos de Meta: qué cambia y cómo desactivarla',
-    excerpt: 'Desde el 28 de octubre Meta activa por defecto la "navegación de productos" en los anuncios que ya tienes corriendo. Qué hace, por qué la desactivamos en nuestras cuentas y cómo hacerlo.',
+    title: 'Navegación de productos de Meta: cómo saber si está activa y desactivarla',
+    excerpt: 'Desde el 28 de octubre de 2026 Meta activó la navegación de productos en anuncios que ya estaban corriendo. Cómo revisar si tus anuncios la tienen, cómo desactivarla ahora y cuándo vale la pena probarla.',
     content: `
-# Navegación de productos de Meta: qué cambia y cómo desactivarla
+# Navegación de productos de Meta: cómo saber si está activa y desactivarla
 
-El 28 de octubre Meta va a cambiar los anuncios que tienes corriendo. Si no haces nada, el cambio queda activado.
+Desde el 28 de octubre de 2026, Meta empezó a activar la "navegación de productos" en anuncios que ya estaban corriendo en Facebook e Instagram. Si no la desactivaste antes de esa fecha, es probable que tus anuncios la tengan encendida.
 
 ## Qué es la navegación de productos
 
-Cuando alguien toca tu anuncio, en vez de llegar directo a tu página, Meta le puede mostrar primero, dentro de Facebook o Instagram, información del producto y sugerencias.
+Cuando alguien toca tu anuncio, en vez de llegar directo a tu página, Meta le puede mostrar primero, dentro de Facebook o Instagram, información del producto y otras sugerencias.
 
 Meta dice que esto sube las conversiones un 3%. Es un dato de su propio experimento. Puede ser cierto, pero lo dice el que gana si la gente se queda más tiempo dentro de su app.
 
-## El problema no es la función
+## Por qué la desactivamos en nuestras cuentas
 
-Es que la activen por defecto en campañas que ya estaban funcionando, sin que nadie la haya probado.
+El problema no es la función. Es que se encendió por defecto en campañas que ya estaban funcionando, sin que nadie la hubiera probado.
 
-Piensa en un negocio que tiene en su página el precio, la oferta, el formulario o el botón de WhatsApp bien puestos. Esa página se trabajó para vender. Si la persona ahora se queda viendo sugerencias dentro de Instagram, puede que nunca llegue ahí.
+Piensa en un negocio que tiene en su página el precio, la oferta, el formulario o el botón de WhatsApp bien puestos. Esa página se trabajó para vender. Si la persona se queda viendo sugerencias dentro de Instagram, puede que nunca llegue ahí.
 
-## Qué vamos a hacer nosotros
+## Cómo saber si tus anuncios la tienen activa
 
-En las cuentas que manejamos la vamos a desactivar antes del 28. Si la queremos probar, la probamos en un solo anuncio y comparamos con los datos de antes. Así decidimos con números, no porque Meta la activó.
+El aviso de Meta traía un botón para rechazar el cambio, pero solo funcionaba antes del 28 de octubre. Si no lo usaste, revisa anuncio por anuncio:
+
+1. Entra al administrador de anuncios y abre la edición del anuncio.
+2. Revisa la sección de **destino** y las opciones de **Advantage+ Creative** (mejoras automáticas del creativo).
+3. Busca la opción de navegación de productos y mira si está encendida.
+
+Si manejas muchos anuncios, empieza por los que más presupuesto tienen.
 
 ## Cómo desactivarla
 
-- Desde el aviso que Meta está mostrando en el administrador de anuncios (botón "Opt out").
-- O anuncio por anuncio, en la configuración de Advantage+ Creative y del destino.
+En esa misma configuración, apaga la opción y publica el cambio. Ten en cuenta:
+
+- **Revisa también los anuncios nuevos.** Meta no ha aclarado si los anuncios que se crean ahora la traen encendida, así que vale la pena mirarlo cada vez que publicas uno.
+- **Si manejas varias cuentas,** revisa cada una por separado. No hay confirmación de que un cambio aplique a todas.
+
+## Si la quieres probar
+
+Pruébala en un solo anuncio y compara contra los datos que ese mismo anuncio tenía antes: costo por resultado, clics hacia tu página y, sobre todo, ventas o mensajes reales. Si mejora, la dejas. Si no, la apagas. La decisión la toman los números, no la configuración por defecto.
 
 Lo que funciona no se toca sin probar. Ni por nosotros, ni por Meta.
     `,
     image: '/blog/post_alerta_navegacion_productos.jpg',
     date: '2026-10-23',
+    updated: '2026-12-10',
     category: 'tendencia',
-    readTime: 2,
+    readTime: 3,
     author: 'Nikolas Garcia - ROZ Social Media',
   },
   {
