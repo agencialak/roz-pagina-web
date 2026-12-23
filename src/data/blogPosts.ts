@@ -1402,6 +1402,179 @@ Si quieres que planeemos tu [publicidad en Facebook e Instagram](/servicios/meta
     readTime: 4,
     author: 'Nikolas Garcia - ROZ Social Media',
   },
+  {
+    id: 'cpm-comparacion',
+    slug: 'costo-por-mil-impresiones-cpm-meta-ads',
+    title: 'Costo por mil impresiones (CPM) en Meta Ads: de $5.500 a $19.000',
+    excerpt: 'Qué es el costo por mil impresiones o CPM, cómo se calcula y por qué mostrar un anuncio mil veces en Facebook e Instagram cuesta el triple en un negocio que en otro. Con datos reales de Colombia.',
+    content: `
+# Costo por mil impresiones (CPM) en Meta Ads: de $5.500 a $19.000
+
+Mostrar un anuncio mil veces nos cuesta $5.500 COP en una cuenta y $19.000 COP en otra. Las dos las manejamos nosotros, y los números son de los mismos 12 días.
+
+La primera es un negocio de mascotas. La segunda, un consultorio de medicina estética.
+
+## Qué es el costo por mil impresiones (CPM)
+
+El CPM es lo que pagas por mostrar tu anuncio mil veces en Facebook o Instagram. No mide clics, mensajes ni ventas: solo cuánto cuesta aparecer.
+
+Se calcula así: **inversión dividida entre impresiones, multiplicada por mil**. Si inviertes $100.000 y tu anuncio se muestra 20.000 veces, tu CPM es de $5.000.
+
+## Por qué cuesta el triple en un negocio que en otro
+
+Ninguna de las dos campañas está mal hecha. Cambia a quién le quieres hablar: hay públicos por los que compiten muchos anunciantes, y Meta cobra más por aparecerles.
+
+## Un CPM alto no es mala noticia por sí solo
+
+En la cuenta cara la gente hace más clic en el anuncio: **4,7% contra 2,6%** en la barata. Pagar más por aparecer puede salir bien si quien ve el anuncio de verdad está interesado.
+
+Por eso el CPM nunca se mira solo. Lo que importa es lo que pasa después: cuánto cuesta [una conversación de WhatsApp](/blog/costo-por-conversacion-whatsapp) y cuántas terminan en venta. Ya lo habíamos visto comparando campañas: [el costo del alcance no es el costo de la venta](/blog/el-costo-de-alcance-no-es-el-costo-de-venta).
+
+## Contra qué número comparar tus campañas
+
+- **Contra el negocio de al lado, no.** Otro público, otra competencia, otro costo.
+- **Contra el video de YouTube, tampoco.** Otro país, otro sector, otro momento.
+- **Contra tu propia cuenta el mes pasado, sí.** Es la comparación que te dice si mejoraste.
+
+¿Contra qué número comparas tus campañas hoy?
+    `,
+    image: '/blog/costo-por-mil-impresiones.jpg',
+    date: '2026-11-19',
+    category: 'educativo',
+    readTime: 3,
+    author: 'Nikolas Garcia - ROZ Social Media',
+  },
+  {
+    id: 'pausar-pauta-enero',
+    slug: 'publicidad-en-enero-pausar-o-bajar-presupuesto',
+    title: 'Publicidad en enero: ¿pausar los anuncios o bajar el presupuesto?',
+    excerpt: 'Llega enero, las ventas bajan y lo primero que se quiere recortar es la publicidad. Por qué apagarla suele costar más de lo que ahorra, qué hacer en su lugar y cuándo sí tiene sentido pausar.',
+    content: `
+# Publicidad en enero: ¿pausar los anuncios o bajar el presupuesto?
+
+Pasa cada año: llega enero, las ventas bajan y aparece el mensaje "pausemos los anuncios este mes".
+
+Lo entendemos. Cuando entra menos plata, uno busca qué gasto recortar, y la publicidad es lo primero que se ve.
+
+## Por qué es lo último que apagaríamos
+
+La publicidad es lo que le trae las ventas al negocio. Si la apagas, te ahorras la inversión del mes, pero lo normal es que dejes de vender mucho más de lo que ahorraste.
+
+Ahorras poco y pierdes bastante.
+
+## Qué hacer si hay que recortar
+
+Preferimos **bajar el presupuesto y dejar prendido lo que mejor venía funcionando**, antes que parar todo. Así el negocio sigue recibiendo mensajes mientras pasa el mes flojo.
+
+Para saber qué dejar prendido hay que mirar qué anuncio trajo clientes, no solo cuál trajo mensajes baratos. Si no tienes ese dato, empieza por [saber cuántas ventas vienen de tus anuncios](/blog/atribucion-de-ventas-y-base-de-datos-whatsapp).
+
+## Cuándo sí tiene sentido pausar
+
+- **El negocio no da abasto** con los pedidos que ya tiene.
+- **No hay nadie que atienda.** Nos pasó con una clienta y lo contamos en [cuándo pausar una campaña de Meta Ads](/blog/cuando-pausar-una-campana-de-meta-ads).
+- **De verdad no hay plata** para sostener nada.
+
+Fuera de eso, enero también es buen momento para planear el año: aquí están las [fechas comerciales de Colombia en 2027](/blog/fechas-comerciales-colombia-2026-2027).
+
+¿Tú qué haces en enero: pausas, bajas el presupuesto o sigues igual?
+    `,
+    image: '/blog/publicidad-en-enero.jpg',
+    date: '2026-12-15',
+    category: 'estrategia',
+    readTime: 3,
+    author: 'Nikolas Garcia - ROZ Social Media',
+  },
+  {
+    id: 'cinco-productos-navidad',
+    slug: 'que-vender-en-navidad-campana-reposteria',
+    title: 'Qué vender en Navidad: probamos 5 productos y uno trajo 2 de cada 3 mensajes',
+    excerpt: 'Datos reales de la campaña de Navidad de una repostería: 5 productos anunciados, 93 conversaciones por WhatsApp a unos $1.100 COP cada una, y 60 llegaron por un solo producto.',
+    content: `
+# Qué vender en Navidad: probamos 5 productos y uno trajo 2 de cada 3 mensajes
+
+Montamos 5 productos en la campaña de Navidad de una repostería de Pereira. Uno solo trajo 2 de cada 3 mensajes.
+
+## Los números, del 10 al 15 de diciembre
+
+- **93 conversaciones** por WhatsApp.
+- Unos **$1.100 COP** por conversación.
+- **60 de esas 93** llegaron por la casita de galletas.
+
+Los otros cuatro también trajeron mensajes, pero ninguno pasó de 13: alfajores 13, torta de buñuelo 9, caja de bites 6 y caja surtida 3. Las 2 restantes llegaron por un carrusel con varios productos.
+
+## Por qué no apostarle todo a un solo producto
+
+En temporada no nos gusta poner toda la inversión en un producto desde el primer día. Preferimos arrancar con varios y dejar que la gente elija con sus mensajes.
+
+Si hubiéramos escogido uno solo a ojo, y no era la casita de galletas, la campaña habría arrancado sin el producto que más pedía la gente.
+
+## Cómo saber qué vender en Navidad en tu negocio
+
+1. Escoge varios productos que puedas entregar bien en temporada.
+2. Haz un anuncio para cada uno, no uno solo con todo.
+3. Déjalos correr unos días y cuenta cuántos mensajes trae cada uno.
+4. Revisa cuáles de esos mensajes terminan en pedido antes de mover el presupuesto.
+
+Que un producto traiga pocos mensajes no obliga a apagarlo de una: aquí explicamos [por qué a veces los dejamos encendidos](/blog/no-apagues-anuncios-que-no-venden). Y si quieres llegar con tiempo a la próxima temporada, estas son las [fechas comerciales de 2027](/blog/fechas-comerciales-colombia-2026-2027).
+
+Lo que uno cree que se va a vender y lo que la gente pide por WhatsApp no siempre es lo mismo. ¿En tu negocio cuál producto te sorprendió en diciembre?
+    `,
+    image: '/blog/que-vender-en-navidad.jpg',
+    date: '2026-12-17',
+    category: 'casos',
+    readTime: 3,
+    author: 'Nikolas Garcia - ROZ Social Media',
+  },
+  {
+    id: 'pausar-campana-clienta',
+    slug: 'cuando-pausar-una-campana-de-meta-ads',
+    title: 'Cuándo pausar una campaña de Meta Ads y cómo hacerlo',
+    excerpt: 'Pausamos las campañas de una clienta y fue la decisión correcta. Cuándo conviene pausar una campaña en Facebook e Instagram, cómo se hace y qué revisar antes de volver a prenderla.',
+    content: `
+# Cuándo pausar una campaña de Meta Ads y cómo hacerlo
+
+Hace poco pausamos las campañas de una clienta, y fue la decisión correcta.
+
+Es odontóloga y se iba de viaje una semana. En esos días no podía dar citas ni responder el WhatsApp.
+
+Si dejábamos la pauta prendida, la gente iba a seguir escribiendo. Pero nadie le iba a contestar ni a agendar. Esa inversión se perdía.
+
+## Cuándo conviene pausar una campaña
+
+Hay negocios que invierten bastante, reciben muchos mensajes y aun así pierden la plata de la pauta. Casi siempre es por una de estas razones:
+
+- **No tienen stock** de lo que anuncian.
+- **No tienen agenda** para recibir más citas.
+- **No alcanzan a responder** a quienes escriben.
+
+Una campaña puede traer resultados y el negocio no estar listo para recibirlos. En esos casos, pausar unos días cuida la inversión.
+
+Pausar porque es un mes flojo es otra cosa. Ahí solemos recomendar bajar el presupuesto, como contamos en [publicidad en enero: pausar o bajar el presupuesto](/blog/publicidad-en-enero-pausar-o-bajar-presupuesto).
+
+## Cómo pausar una campaña en Meta
+
+1. Entra al Administrador de anuncios.
+2. Busca la campaña en la pestaña Campañas.
+3. Apaga el interruptor que aparece junto al nombre.
+
+La campaña queda guardada con su configuración y puedes volver a prenderla con el mismo interruptor. Si la pausa es de varios días, al regresar puede necesitar un tiempo para volver a estabilizarse, así que no la juzgues por el primer día.
+
+## Antes de volver a prenderla
+
+- Que alguien pueda responder el WhatsApp desde el primer mensaje.
+- Que haya agenda o inventario para lo que anuncias.
+- Que la oferta y los precios del anuncio sigan vigentes.
+
+Nuestro trabajo no es solo prender campañas, subir presupuesto o apagar anuncios. También es mirar el negocio.
+
+Si mañana te llegan el doble de mensajes, ¿tienes cómo atenderlos?
+    `,
+    image: '/blog/pausar-campana-meta-ads.jpg',
+    date: '2026-12-22',
+    category: 'estrategia',
+    readTime: 3,
+    author: 'Nikolas Garcia - ROZ Social Media',
+  },
 ]
 
 // Más recientes primero, sin importar el orden en que se agregaron arriba
